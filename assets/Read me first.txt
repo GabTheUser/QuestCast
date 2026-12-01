@@ -1,0 +1,80 @@
+QuestCast - see your Meta Quest 3 / 3S / 2 / Pro on a Windows PC
+=================================================================
+
+There are 3 ways to connect. Start with B (USB): it needs the least setup and is the most reliable.
+
+  A. Wi-Fi with the headset app   - the headset shows a 4-digit code, you type it on the PC
+  B. USB cable                    - no headset app, no code
+  C. Wi-Fi without the app        - start with B, press "Go wireless", unplug the cable
+
+
+BEFORE YOU START (one time)
+---------------------------
+1. Turn on Developer Mode for the headset:
+   Meta Horizon app on your phone -> Devices -> your headset -> Headset settings -> Developer Mode.
+   (Meta asks you to create a free developer organization first.)
+2. Get a USB-C cable that carries DATA (some cables only charge).
+3. Unzip QuestCast-win64.zip anywhere and run QuestCast\QuestCast.exe.
+   If Windows SmartScreen warns about an unknown app: "More info" -> "Run anyway".
+   If Windows Firewall asks about QuestCast: allow it on private networks.
+
+
+B. USB CABLE  (no app needed)
+-----------------------------
+1. Plug the headset into the PC.
+2. Put the headset on and accept "Allow USB debugging" (tick "Always allow from this computer").
+3. In QuestCast on the PC, click the headset with the green "USB" badge. The picture appears.
+
+
+C. WI-FI WITHOUT THE APP
+------------------------
+1. Connect with B (USB cable) first.
+2. Press "Go wireless" in the bottom bar, wait a few seconds, then unplug the cable.
+   The headset now shows in the list as "Wireless". QuestCast reconnects to it by itself
+   next time, until the headset restarts (after a restart, repeat steps 1-2).
+   The PC and headset must be on the same Wi-Fi network.
+
+
+A. WI-FI WITH THE HEADSET APP  (code)
+-------------------------------------
+1. Install the headset app once: plug in the cable, click "Install the headset app (USB)..."
+   in QuestCast, pick the headset, press Install. (Or install QuestCast.apk with SideQuest.)
+2. In the headset open QuestCast: App Library -> Unknown Sources -> QuestCast.
+   Allow screen sharing when asked. It shows a 4-digit code and "Waiting for PC".
+3. On the PC, click the headset with the blue "Wi-Fi" badge and type the code.
+   Not in the list? Use "Connect by IP address..." - the IP is shown under the code in the headset.
+
+
+CONTROLS
+--------
+EN / RU (bottom left)         language (the headset app has the same switch at the top)
+Left eye / Right eye / Both   which eye's view to show (drop-down)
+Lens fix                      straightens the headset's fisheye picture (turn off to compare)
+Zoom slider / mouse wheel     zoom in and out
+Record                        saves an .mp4 (to Videos\QuestCast; change in Settings)
+Camera icon                   saves a screenshot
+Fullscreen                    the corners icon, F11, or double-click the picture (Esc to leave)
+Settings (gear)               quality, lens fine-tuning, keep display on, log folder
+
+
+IF SOMETHING DOESN'T WORK
+-------------------------
+- "No picture - is the headset asleep?": the headset turns its display off when nobody wears it.
+  Put it on, or in Settings tick "Keep the headset display on" (USB/Go wireless only).
+- The headset says "No internet connection" and apps don't open: the headset can't reach Meta's
+  servers. Apps (including QuestCast) won't start until it can. Options B and C still work.
+- No headset in the list over Wi-Fi: both devices must be on the same network. Guest networks
+  and some routers block devices from seeing each other. Try "Connect by IP address...".
+- Wrong code: the code is shown in the headset's QuestCast window. After 5 wrong tries the
+  headset picks a new code.
+
+
+REPORTING RESULTS  (please send these back)
+-------------------------------------------
+For each way you tried (A, B, C):
+  - Did it connect? Did a picture show? Roughly how smooth (fps is shown bottom-left)?
+  - With option A: did the picture look like the headset view? Is it better with
+    "Lens fix" on or off? Does the bottom-left say "detecting view" for long?
+  - Headset model and Horizon OS version (Settings -> System -> About in the headset).
+  - The log file: Settings (gear) -> "Open log folder" -> questcast.log
+  - Screenshots of anything that looks wrong.

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+tools/
+build/
+dist/
+headset-app/build/
+# APK signing key: keep a private backup! Updates only install over older versions signed with the same key.
+headset-app/questcast.keystore
+*.mp4
+*.mkv
